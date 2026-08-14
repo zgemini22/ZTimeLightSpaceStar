@@ -1,0 +1,5 @@
+dist/
+downloads/*.apk
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,20 @@
+{
+  "_comment": "Release metadata for the Three-Column Notebook Android app. Regenerate with: python3 tools/update_apk.py downloads/<file>.apk --version 1.0 --version-code 1  — it fills in filename, sizeBytes, sha256 and released, and sets available to true.",
+  "name": "Three-Column Notebook",
+  "nameZh": "三栏笔记本",
+  "package": "com.threecolumn.cbt",
+  "author": "Shengxing Zhang",
+  "authorZh": "张圣兴",
+  "source": "https://github.com/zgemini22/CBT-Three-Column",
+  "license": "PolyForm Noncommercial License 1.0.0",
+  "licenseUrl": "/learn/psychology/three-column-notebook/license/",
+  "platform": "Android 8.0 (API 26) and above",
+  "version": "1.0",
+  "versionCode": 1,
+  "available": false,
+  "filename": null,
+  "url": null,
+  "sizeBytes": null,
+  "sha256": null,
+  "released": null
+}
